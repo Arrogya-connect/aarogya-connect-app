@@ -95,7 +95,7 @@ cd aarogya-connect-app
 npm install
 ```
 
-### 2. Run the App
+### 2. Run The App
 
 ```bash
 npx expo start
